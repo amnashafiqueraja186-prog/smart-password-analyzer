@@ -841,3 +841,79 @@ footer {
         text-align: center;
     }
 }
+
+/* FINAL HERO LAYOUT FIX */
+
+main.container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+main.container > .hero#home {
+    width: 100%;
+    max-width: 1350px;
+    min-height: 430px;
+    margin: 0 auto;
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr);
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+main.container > .hero#home .hero-content {
+    width: 100%;
+    max-width: 600px;
+    min-width: 0;
+    text-align: left;
+}
+
+main.container > .hero#home .hero-content h1 {
+    font-size: clamp(42px, 4.5vw, 62px);
+    line-height: 1.15;
+    max-width: 600px;
+}
+
+main.container > .hero#home .hero-content p {
+    font-size: 15px;
+    max-width: 520px;
+}
+
+main.container > .hero#home .hero-visual {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main.container > .hero#home .visual-circle {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+main.container > .hero#home .shield {
+    font-size: 100px;
+}
+
+@media (max-width: 700px) {
+    main.container > .hero#home {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 55px;
+        padding: 55px 7%;
+    }
+
+    main.container > .hero#home .hero-content {
+        text-align: center;
+        margin: auto;
+    }
+
+    main.container > .hero#home .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
