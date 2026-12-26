@@ -4,50 +4,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Smart Password Strength Analyzer with password strength analysis, pattern detection and breach detection.">
-    <title>Smart Password Strength Analyzer | SENTINEL</title>
+    <meta name="description" content="SENTINEL Smart Password Strength Analyzer">
+    <title>SENTINEL | Smart Password Strength Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 
 <header class="navbar">
-    <div class="brand">
+    <a href="#" class="brand">
         <div class="brand-icon">S</div>
         <div>
             <h2>SENTINEL</h2>
             <span>SECURITY INTELLIGENCE</span>
         </div>
-    </div>
-    <div class="nav-status">
-        <span class="status-dot"></span>
-        SYSTEM ONLINE
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#features">Features</a>
+        <a href="#team">Our Team</a>
+    </nav>
+
+    <div class="online">
+        <span></span> SYSTEM ONLINE
     </div>
 </header>
 
-<main class="main-container">
+<main class="container">
 
-    <section class="hero">
-        <div class="eyebrow">● PASSWORD SECURITY CENTER</div>
-        <h1>Smart Password <span>Strength Analyzer.</span></h1>
-        <p>Analyze password strength, identify security weaknesses, detect common patterns, and check known data breaches.</p>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span>✦</span> ADVANCED PASSWORD SECURITY
+            </div>
+
+            <h1>Protect Your Digital Identity With
+                <span>Smarter Security.</span>
+            </h1>
+
+            <p>
+                Analyze password strength, detect security weaknesses,
+                identify common patterns and check known password breaches
+                with SENTINEL.
+            </p>
+
+            <a href="#analyzer" class="hero-btn">
+                Start Analysis <span>→</span>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-circle">
+                <div class="shield">⬡</div>
+                <div class="visual-check">✓</div>
+            </div>
+            <div class="visual-caption">
+                <span class="pulse"></span>
+                SECURITY MONITORING ACTIVE
+            </div>
+        </div>
+    </section>
+
+    <section class="section-heading" id="analyzer">
+        <div>
+            <span class="section-label">01 / SECURITY TOOL</span>
+            <h2>Password Analyzer</h2>
+            <p>Test a dummy password to evaluate its security.</p>
+        </div>
+        <div class="live-badge">● LIVE ANALYSIS</div>
     </section>
 
     <section class="dashboard">
 
         <div class="analyzer-card">
-            <div class="card-heading">
-                <div>
-                    <span class="section-label">01 / ANALYSIS TOOL</span>
-                    <h2>Password Analyzer</h2>
-                </div>
-                <div class="lock-icon">⌑</div>
+            <div class="card-top">
+                <div class="card-icon">⌑</div>
+                <span class="section-label">PASSWORD TESTING</span>
             </div>
 
-            <label for="password">ENTER TEST PASSWORD</label>
+            <h2>Check Your Password</h2>
+            <p class="muted">Enter a dummy password below to begin.</p>
+
+            <label for="password">PASSWORD INPUT</label>
 
             <div class="password-wrapper">
                 <input type="password" id="password"
-                    placeholder="Enter your password..."
+                    placeholder="Enter a test password..."
                     autocomplete="off">
                 <button type="button" id="togglePassword"
                     onclick="togglePasswordVisibility()">👁</button>
@@ -59,54 +104,55 @@
 
             <div class="privacy-note">
                 <span>◆</span>
-                Use a dummy password for testing. Do not enter your personal password.
+                Never enter your real or personal password.
             </div>
         </div>
 
-        <div class="overview-card">
+        <div class="overview-card" id="features">
             <span class="section-label">02 / SECURITY OVERVIEW</span>
             <h2>What We Analyze</h2>
 
             <div class="feature-item">
                 <div class="feature-icon purple">◈</div>
                 <div>
-                    <h3>Password Strength</h3>
-                    <p>Evaluate password complexity</p>
+                    <h3>Strength Analysis</h3>
+                    <p>Evaluate password complexity and strength.</p>
                 </div>
+                <span class="feature-arrow">↗</span>
             </div>
 
             <div class="feature-item">
                 <div class="feature-icon blue">⌁</div>
                 <div>
                     <h3>Pattern Detection</h3>
-                    <p>Identify common password patterns</p>
+                    <p>Identify predictable password patterns.</p>
                 </div>
+                <span class="feature-arrow">↗</span>
             </div>
 
             <div class="feature-item">
                 <div class="feature-icon green">✓</div>
                 <div>
                     <h3>Breach Detection</h3>
-                    <p>Check known exposed passwords</p>
+                    <p>Check known exposed passwords.</p>
                 </div>
+                <span class="feature-arrow">↗</span>
             </div>
         </div>
-
     </section>
 
     <section id="result" class="results-section" hidden>
-
-        <div class="results-heading">
+        <div class="section-heading">
             <div>
                 <span class="section-label">03 / ANALYSIS REPORT</span>
-                <h2>Your Security Report</h2>
+                <h2>Security Analysis Report</h2>
             </div>
-            <span class="report-tag">LIVE RESULTS</span>
+            <span class="live-badge">RESULT GENERATED</span>
         </div>
 
         <div class="strength-card">
             <div>
-                <span class="section-label">OVERALL PASSWORD STATUS</span>
+                <span class="section-label">OVERALL SECURITY STATUS</span>
                 <h2 id="strength">Not Analyzed</h2>
                 <p id="score">Score: --/4</p>
             </div>
@@ -119,6 +165,7 @@
                 <strong id="entropy">--</strong>
                 <small>Bits</small>
             </div>
+
             <div class="stat-card">
                 <span>ESTIMATED CRACK TIME</span>
                 <strong id="crackTime">--</strong>
@@ -149,55 +196,59 @@
             <h3>How to Improve Your Password</h3>
             <ul id="suggestions"></ul>
         </div>
-
     </section>
 
-    <!-- PROJECT TEAM -->
-    <section class="team-section">
-
-        <div class="team-heading">
-            <span class="section-label">07 / PROJECT INFORMATION</span>
-            <h2>Project Team</h2>
-
-            <p><strong>Course:</strong> Information Security (IS)</p>
-            <p><strong>Project:</strong> Smart Password Strength Analyzer</p>
-            <p><strong>Supervisor:</strong> Dr. Saifullah</p>
+    <section class="team-section" id="team">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">07 / PROJECT INFORMATION</span>
+                <h2>Meet Our Team</h2>
+                <p>Information Security Project</p>
+            </div>
+            <div class="team-tag">ACADEMIC PROJECT</div>
         </div>
 
         <div class="team-grid">
-
             <div class="team-member">
-                <div class="member-number">01</div>
+                <span>01</span>
                 <h3>Amna Shafique</h3>
                 <p>BAI243008</p>
             </div>
 
             <div class="team-member">
-                <div class="member-number">02</div>
+                <span>02</span>
                 <h3>Fatima Rashid</h3>
                 <p>BAI243010</p>
             </div>
 
             <div class="team-member">
-                <div class="member-number">03</div>
+                <span>03</span>
                 <h3>Muhammed Wasif</h3>
                 <p>BAI243029</p>
             </div>
 
             <div class="team-member">
-                <div class="member-number">04</div>
+                <span>04</span>
                 <h3>Hazib Rasheed</h3>
                 <p>BAI243037</p>
             </div>
+        </div>
 
+        <div class="supervisor">
+            <div class="supervisor-icon">✦</div>
+            <div>
+                <span>PROJECT SUPERVISOR</span>
+                <h3>Dr. Saifullah</h3>
+                <p>Course: Information Security (IS)</p>
+            </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-brand">SENTINEL <span>●</span></div>
+        <div class="footer-brand">SENTINEL<span> ●</span></div>
         <p>Smart Password Strength Analyzer</p>
-        <p class="footer-small">Information Security Project | Course IS</p>
-        <p class="footer-small">Password Security Awareness and Analysis</p>
+        <p class="footer-small">Information Security | Academic Project</p>
+        <p class="footer-small">© 2026 SENTINEL Security Intelligence</p>
     </footer>
 
 </main>
