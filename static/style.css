@@ -891,3 +891,23 @@ footer .footer-small {
         grid-template-columns: 1fr;
     }
 }
+.analyze-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.breach-warning {
+    color: #ff5e78 !important;
+    border-color: rgba(255, 94, 120, 0.4) !important;
+    background: rgba(255, 94, 120, 0.08) !important;
+}
+
+.breach-safe {
+    color: #22c993 !important;
+    border-color: rgba(34, 201, 147, 0.4) !important;
+    background: rgba(34, 201, 147, 0.08) !important;
+}
+
+.breach-unknown {
+    color: #f6bd4a;
+}
