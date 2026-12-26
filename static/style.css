@@ -794,3 +794,50 @@ footer {
         font-size: 15px;
     }
 }
+/* Fix Hero Section Alignment */
+
+.hero {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero-visual {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-circle {
+    width: 250px;
+    height: 250px;
+}
+
+.shield {
+    font-size: 95px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+}
