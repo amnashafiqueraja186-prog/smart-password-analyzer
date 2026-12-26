@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sentinel | Smart Password Analyzer</title>
+    <meta name="description" content="Smart Password Strength Analyzer with password strength analysis, pattern detection and breach detection.">
+    <title>Smart Password Strength Analyzer | SENTINEL</title>
     <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -24,13 +25,15 @@
 </header>
 
 <main class="main-container">
+
     <section class="hero">
         <div class="eyebrow">● PASSWORD SECURITY CENTER</div>
-        <h1>Secure your digital <span>identity.</span></h1>
-        <p>Analyze password strength, identify security weaknesses, and check known data breaches.</p>
+        <h1>Smart Password <span>Strength Analyzer.</span></h1>
+        <p>Analyze password strength, identify security weaknesses, detect common patterns, and check known data breaches.</p>
     </section>
 
     <section class="dashboard">
+
         <div class="analyzer-card">
             <div class="card-heading">
                 <div>
@@ -41,9 +44,13 @@
             </div>
 
             <label for="password">ENTER TEST PASSWORD</label>
+
             <div class="password-wrapper">
-                <input type="password" id="password" placeholder="Enter your password..." autocomplete="off">
-                <button type="button" id="togglePassword" onclick="togglePasswordVisibility()">👁</button>
+                <input type="password" id="password"
+                    placeholder="Enter your password..."
+                    autocomplete="off">
+                <button type="button" id="togglePassword"
+                    onclick="togglePasswordVisibility()">👁</button>
             </div>
 
             <button class="analyze-btn" onclick="checkPassword()">
@@ -58,23 +65,37 @@
 
         <div class="overview-card">
             <span class="section-label">02 / SECURITY OVERVIEW</span>
-            <h2>What we analyze</h2>
+            <h2>What We Analyze</h2>
+
             <div class="feature-item">
                 <div class="feature-icon purple">◈</div>
-                <div><h3>Password Strength</h3><p>Evaluate password complexity</p></div>
+                <div>
+                    <h3>Password Strength</h3>
+                    <p>Evaluate password complexity</p>
+                </div>
             </div>
+
             <div class="feature-item">
                 <div class="feature-icon blue">⌁</div>
-                <div><h3>Pattern Detection</h3><p>Identify common patterns</p></div>
+                <div>
+                    <h3>Pattern Detection</h3>
+                    <p>Identify common password patterns</p>
+                </div>
             </div>
+
             <div class="feature-item">
                 <div class="feature-icon green">✓</div>
-                <div><h3>Breach Detection</h3><p>Check known exposed passwords</p></div>
+                <div>
+                    <h3>Breach Detection</h3>
+                    <p>Check known exposed passwords</p>
+                </div>
             </div>
         </div>
+
     </section>
 
     <section id="result" class="results-section" hidden>
+
         <div class="results-heading">
             <div>
                 <span class="section-label">03 / ANALYSIS REPORT</span>
@@ -105,7 +126,9 @@
             </div>
         </div>
 
-        <div id="breachResult" class="breach-unknown">Breach check pending.</div>
+        <div id="breachResult" class="breach-unknown">
+            Breach check pending.
+        </div>
 
         <div class="details-grid">
             <div class="detail-card">
@@ -113,6 +136,7 @@
                 <h3>Security Checks</h3>
                 <ul id="checks"></ul>
             </div>
+
             <div class="detail-card">
                 <span class="section-label">05 / DETECTION</span>
                 <h3>Detected Patterns</h3>
@@ -125,15 +149,61 @@
             <h3>How to Improve Your Password</h3>
             <ul id="suggestions"></ul>
         </div>
+
+    </section>
+
+    <!-- PROJECT TEAM -->
+    <section class="team-section">
+
+        <div class="team-heading">
+            <span class="section-label">07 / PROJECT INFORMATION</span>
+            <h2>Project Team</h2>
+
+            <p><strong>Course:</strong> Information Security (IS)</p>
+            <p><strong>Project:</strong> Smart Password Strength Analyzer</p>
+            <p><strong>Supervisor:</strong> Dr. Saifullah</p>
+        </div>
+
+        <div class="team-grid">
+
+            <div class="team-member">
+                <div class="member-number">01</div>
+                <h3>Amna Shafique</h3>
+                <p>BAI243008</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-number">02</div>
+                <h3>Fatima Rashid</h3>
+                <p>BAI243010</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-number">03</div>
+                <h3>Muhammed Wasif</h3>
+                <p>BAI243029</p>
+            </div>
+
+            <div class="team-member">
+                <div class="member-number">04</div>
+                <h3>Hazib Rasheed</h3>
+                <p>BAI243037</p>
+            </div>
+
+        </div>
     </section>
 
     <footer>
         <div class="footer-brand">SENTINEL <span>●</span></div>
-        <p>Smart Password Analyzer | Information Security Project</p>
-        <p class="footer-small">Password security awareness and analysis</p>
+        <p>Smart Password Strength Analyzer</p>
+        <p class="footer-small">Information Security Project | Course IS</p>
+        <p class="footer-small">Password Security Awareness and Analysis</p>
     </footer>
+
 </main>
 
+<script src="https://cdn.jsdelivr.net/npm/zxcvbn@4.4.2/dist/zxcvbn.js"></script>
 <script src="static/script.js"></script>
+
 </body>
 </html>
