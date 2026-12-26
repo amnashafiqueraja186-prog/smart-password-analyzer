@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel | Smart Password Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="brand">
+        <div class="brand-icon">S</div>
+        <div>
+            <h2>SENTINEL</h2>
+            <span>SECURITY INTELLIGENCE</span>
+        </div>
+    </div>
+    <div class="nav-status">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+    </div>
+</header>
+
+<main class="main-container">
+
+    <section class="hero">
+        <div class="eyebrow">● PASSWORD SECURITY CENTER</div>
+        <h1>Secure your digital <span>identity.</span></h1>
+        <p>Analyze password strength, identify security weaknesses, and check known data breaches.</p>
+    </section>
+
+    <section class="dashboard">
+
+        <div class="analyzer-card">
+            <div class="card-heading">
+                <div>
+                    <span class="section-label">01 / ANALYSIS TOOL</span>
+                    <h2>Password Analyzer</h2>
+                </div>
+                <div class="lock-icon">⌑</div>
+            </div>
+
+            <label for="password">ENTER TEST PASSWORD</label>
+
+            <div class="password-wrapper">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password..."
+                    autocomplete="off"
+                >
+                <button type="button" id="togglePassword"
+                    onclick="togglePasswordVisibility()">👁</button>
+            </div>
+
+            <button class="analyze-btn" onclick="checkPassword()">
+                Analyze Password <span>→</span>
+            </button>
+
+            <div class="privacy-note">
+                <span>◆</span>
+                Use a dummy password for testing. Do not enter your personal password.
+            </div>
+        </div>
+
+        <div class="overview-card">
+            <span class="section-label">02 / SECURITY OVERVIEW</span>
+            <h2>What we analyze</h2>
+
+            <div class="feature-item">
+                <div class="feature-icon purple">◈</div>
+                <div>
+                    <h3>Password Strength</h3>
+                    <p>Evaluate password complexity</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon blue">⌁</div>
+                <div>
+                    <h3>Pattern Detection</h3>
+                    <p>Identify common patterns</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon green">✓</div>
+                <div>
+                    <h3>Breach Detection</h3>
+                    <p>Check known exposed passwords</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="result" class="results-section" hidden>
+
+        <div class="results-heading">
+            <div>
+                <span class="section-label">03 / ANALYSIS REPORT</span>
+                <h2>Your Security Report</h2>
+            </div>
+            <span class="report-tag">LIVE RESULTS</span>
+        </div>
+
+        <div class="strength-card">
+            <div>
+                <span class="section-label">OVERALL PASSWORD STATUS</span>
+                <h2 id="strength">Not Analyzed</h2>
+                <p id="score">Score: --/4</p>
+            </div>
+            <div class="strength-symbol">◈</div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>ENTROPY</span>
+                <strong id="entropy">--</strong>
+                <small>Bits</small>
+            </div>
+
+            <div class="stat-card">
+                <span>ESTIMATED CRACK TIME</span>
+                <strong id="crackTime">--</strong>
+                <small>Estimated time</small>
+            </div>
+        </div>
+
+        <div id="breachResult" class="breach-unknown">
+            Breach check pending.
+        </div>
+
+        <div class="details-grid">
+
+            <div class="detail-card">
+                <span class="section-label">04 / REQUIREMENTS</span>
+                <h3>Security Checks</h3>
+                <ul id="checks"></ul>
+            </div>
+
+            <div class="detail-card">
+                <span class="section-label">05 / DETECTION</span>
+                <h3>Detected Patterns</h3>
+                <ul id="patterns"></ul>
+            </div>
+
+        </div>
+
+        <div class="detail-card suggestions-card">
+            <span class="section-label">06 / RECOMMENDATIONS</span>
+            <h3>How to Improve Your Password</h3>
+            <ul id="suggestions"></ul>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-brand">SENTINEL <span>●</span></div>
+        <p>Smart Password Analyzer | Information Security Project</p>
+        <p class="footer-small">Password security awareness and analysis</p>
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
