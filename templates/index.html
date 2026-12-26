@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sentinel | Smart Password Analyzer</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="description" content="Smart Password Analyzer with password strength and breach detection.">
+    <title>SENTINEL | Smart Password Analyzer</title>
+
+    <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 
@@ -17,6 +19,7 @@
             <span>SECURITY INTELLIGENCE</span>
         </div>
     </div>
+
     <div class="nav-status">
         <span class="status-dot"></span>
         SYSTEM ONLINE
@@ -45,12 +48,10 @@
             <label for="password">ENTER TEST PASSWORD</label>
 
             <div class="password-wrapper">
-                <input
-                    type="password"
-                    id="password"
+                <input type="password" id="password"
                     placeholder="Enter your password..."
-                    autocomplete="off"
-                >
+                    autocomplete="off">
+
                 <button type="button" id="togglePassword"
                     onclick="togglePasswordVisibility()">👁</button>
             </div>
@@ -134,7 +135,6 @@
         </div>
 
         <div class="details-grid">
-
             <div class="detail-card">
                 <span class="section-label">04 / REQUIREMENTS</span>
                 <h3>Security Checks</h3>
@@ -146,7 +146,6 @@
                 <h3>Detected Patterns</h3>
                 <ul id="patterns"></ul>
             </div>
-
         </div>
 
         <div class="detail-card suggestions-card">
@@ -165,7 +164,8 @@
 
 </main>
 
-<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="https://cdn.jsdelivr.net/npm/zxcvbn@4.4.2/dist/zxcvbn.js"></script>
+<script src="static/script.js"></script>
 
 </body>
 </html>
