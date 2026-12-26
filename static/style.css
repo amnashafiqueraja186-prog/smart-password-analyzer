@@ -43,6 +43,35 @@ button, input {
 
 /* NAVBAR */
 
+/* MAKE BOTH DASHBOARD BOXES SMALLER */
+
+.dashboard {
+    width: 75% !important;
+    max-width: 950px;
+    margin: 0 auto !important;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 18px;
+    align-items: stretch;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .dashboard {
+        width: 85% !important;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .dashboard {
+        width: 95% !important;
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
+
 .navbar {
     width: 100%;
     min-height: 76px;
