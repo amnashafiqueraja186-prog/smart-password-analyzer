@@ -46,7 +46,7 @@ button, input {
 /* MAKE BOTH DASHBOARD BOXES SMALLER */
 
 .dashboard {
-    width: 20% !important;
+    width: 50% !important;
     max-width: 950px;
     margin: 0 auto !important;
     display: grid;
@@ -58,7 +58,7 @@ button, input {
 /* TABLET */
 @media (max-width: 900px) {
     .dashboard {
-        width: 25% !important;
+        width:50% !important;
         grid-template-columns: 1fr;
     }
 }
@@ -66,7 +66,7 @@ button, input {
 /* MOBILE */
 @media (max-width: 600px) {
     .dashboard {
-        width: 25% !important;
+        width: 55% !important;
         grid-template-columns: 1fr;
         gap: 14px;
     }
