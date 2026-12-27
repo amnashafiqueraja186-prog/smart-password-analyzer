@@ -46,7 +46,7 @@ button, input {
 /* MAKE BOTH DASHBOARD BOXES SMALLER */
 
 .dashboard {
-    width: 50% !important;
+    width: 70% !important;
     max-width: 950px;
     margin: 0 auto !important;
     display: grid;
